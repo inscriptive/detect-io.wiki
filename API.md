@@ -20,3 +20,16 @@ Samples have the following structure:
 | **timestamp** | A number of milliseconds since the epoch |
 | **value** | A floating point value |
 
+### Example
+
+    curl https://api.detect.io/append \
+        -d '{
+            "timeseries_id": "host-1.http.500s.5-min-rate",
+            "api_token": "988881adc9fc3655077dc2d4d757d480b5ea0e11",
+            "interpolation_period_millis": 1000,
+            "samples": [
+                {"timestamp": 1503425636000, "value": 0.68},
+                {"timestamp": 1503425637020, "value": 0.70},
+                {"timestamp": 1503425638004, "value": 0.71},
+            ]
+        }'
