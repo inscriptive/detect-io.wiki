@@ -30,6 +30,6 @@ Samples have the following structure:
             "samples": [
                 {"timestamp": 1503425636000, "value": 0.68},
                 {"timestamp": 1503425637020, "value": 0.70},
-                {"timestamp": 1503425638004, "value": 0.71},
+                {"timestamp": 1503425638004, "value": 0.71}
             ]
         }'
