@@ -1,0 +1,1 @@
+Have a question? [Create an issue!](https://github.com/inscriptive/detect-io/issues/new)
